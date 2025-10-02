@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Counter</title>
+    <style>
+      body { font-family: system-ui, Arial, sans-serif; margin: 2rem; }
+      .counter { display: flex; align-items: center; gap: 0.75rem; }
+      #counterValue { min-width: 8rem; display: inline-block; font-weight: 600; }
+      button { padding: 0.5rem 0.75rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Counter</h1>
+    <div class="counter">
+      <span id="counterValue">Counter: 0</span>
+      <button id="increaseBtn" aria-label="Increase">Increase</button>
+      <button id="decreaseBtn" aria-label="Decrease">Decrease</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <!-- Build outputs go to ./dist -->
+    <script type="module" src="./dist/Counter.js"></script>
+  </body>
+  </html>

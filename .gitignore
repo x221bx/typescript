@@ -1,0 +1,9 @@
+# Project exclude paths
+/Counter.d.ts
+/Counter.d.ts.map
+/counter.js
+/Counter.js.map
+/index.d.ts
+/index.d.ts.map
+/index.js
+/index.js.map
